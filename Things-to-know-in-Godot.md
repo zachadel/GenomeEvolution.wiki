@@ -1,0 +1,1 @@
+* Continue in switch cases will only adhere to the switch case, and not the outer loop they are encased in.
